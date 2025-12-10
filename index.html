@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Geométrica | UTEZ</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="logo-container">
+        <i class="fas fa-university fa-2x"></i>
+        <h1>Geometría UTEZ</h1>
+    </div>
+    <p>Proyecto Integrador - Cálculo de Volúmenes</p>
+</header>
+
+<main>
+    <section class="menu-container">
+        <h2>Selecciona una Figura para calcular</h2>
+        <div class="cards-grid">
+
+            <div class="card" onclick="showForm('cubo')">
+                <div class="icon-3d" id="3d-cubo" style="height: 150px;"></div>
+                <h3>Cubo</h3>
+                <p>V = L³</p>
+            </div>
+
+            <div class="card" onclick="showForm('esfera')">
+                <div class="icon-3d" id="3d-esfera" style="height: 150px;"></div>
+                <h3>Esfera</h3>
+                <p>V = 4/3 π r³</p>
+            </div>
+
+            <div class="card" onclick="showForm('cilindro')">
+                <div class="icon-3d" id="3d-cilindro" style="height: 150px;"></div>
+                <h3>Cilindro</h3>
+                <p>V = π r² h</p>
+            </div>
+
+            <div class="card" onclick="showForm('cono')">
+                <div class="icon-3d" id="3d-cono" style="height: 150px;"></div>
+                <h3>Cono</h3>
+                <p>V = 1/3 π r² h</p>
+            </div>
+
+            <div class="card" onclick="showForm('piramide')">
+                <div class="icon-3d" id="3d-piramide" style="height: 150px;"></div>
+                <h3>Pirámide</h3>
+                <p>V = (Ab * h) / 3</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="calculation-area" class="calc-container hidden">
+        <h2 id="shape-title">Cálculo</h2>
+        <div id="inputs-container">
+        </div>
+        <button onclick="calculate()" class="btn-calc">Calcular Volumen</button>
+        <button onclick="reset()" class="btn-reset">Regresar</button>
+
+        <div id="result" class="result-box">
+            Resultado: <span>0</span>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2025 - Desarrollado por el Equipo Halcones UTEZ</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

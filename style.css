@@ -1,0 +1,168 @@
+/* Variables de colores UTEZ */
+:root {
+    --utez-green: #009B3A;
+    --utez-dark-green: #005A2B;
+    --utez-blue: #002F6C;
+    --white: #ffffff;
+    --glass: rgba(255, 255, 255, 0.9);
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    /* Fondo degradado estilo tecnológico */
+    background: linear-gradient(135deg, var(--utez-blue), var(--utez-dark-green));
+    min-height: 100vh;
+    color: #333;
+}
+
+header {
+    background: var(--glass);
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    color: var(--utez-dark-green);
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+main {
+    padding: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+h2 {
+    color: var(--white);
+    text-align: center;
+    margin-bottom: 30px;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+/* --- MENU DE TARJETAS 3D --- */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--glass);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+    background: white;
+}
+
+.icon-3d {
+    /* Ajustes para el contenedor del Canvas 3D */
+    width: 100%;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.card h3 {
+    margin: 10px 0;
+    color: var(--utez-blue);
+    font-size: 1.2rem;
+}
+
+/* --- AREA DE CÁLCULO --- */
+.hidden {
+    display: none;
+}
+
+.calc-container {
+    background: var(--glass);
+    padding: 30px;
+    border-radius: 20px;
+    margin-top: 20px;
+    text-align: center;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.input-group {
+    margin: 15px 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: var(--utez-blue);
+}
+
+input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 80%;
+    font-size: 1rem;
+}
+
+/* Botones */
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1rem;
+    margin: 10px;
+    transition: background 0.3s;
+}
+
+.btn-calc {
+    background-color: var(--utez-green);
+    color: white;
+}
+
+.btn-calc:hover {
+    background-color: #007a2e;
+}
+
+.btn-reset {
+    background-color: var(--utez-blue);
+    color: white;
+}
+
+.btn-reset:hover {
+    background-color: #001f4d;
+}
+
+.result-box {
+    margin-top: 20px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--utez-dark-green);
+    padding: 15px;
+    border-top: 2px solid var(--utez-green);
+}
+
+footer {
+    text-align: center;
+    color: rgba(255,255,255,0.7);
+    margin-top: 50px;
+    padding-bottom: 20px;
+}
